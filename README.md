@@ -102,45 +102,11 @@
 
 ---
 
-## `> ACHIEVEMENTS`
+## `> ACTIVITY LOG`
 
 <div align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jahirulanik&theme=nightowl" alt="Profile details" />
-
-<br/>
-
-<img width="41%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jahirulanik&theme=nightowl" alt="Stats" />
-<img width="41%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jahirulanik&theme=nightowl&utcOffset=2" alt="Most productive time of day" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=jahirulanik&hide_border=true&background=0b1220&stroke=16324f&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=cbd5e1&dates=64748b&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
-
-<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jahirulanik&bg_color=0b1220&color=7dd3fc&line=22d3ee&point=ffffff&area=true&area_color=1e3a5f&hide_border=true" width="100%" alt="Contribution activity graph" />
-
-</div>
-
----
-
-## `> BONUS STAGE`
-
-<div align="center">
-
-<!--
-  Powered by .github/workflows/snake.yml.
-  The images 404 until that workflow has run once and created the `output` branch:
-  Actions tab → "Generate contribution snake" → Run workflow.
--->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jahirulanik/jahirulanik/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jahirulanik/jahirulanik/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/jahirulanik/jahirulanik/output/snake.gif" width="100%" alt="Snake eating my contribution graph" />
-</picture>
-
-<sub>the snake eats my commits</sub>
 
 </div>
 
