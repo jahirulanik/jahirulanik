@@ -106,7 +106,14 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jahirulanik&bg_color=0b1220&color=7dd3fc&line=22d3ee&point=ffffff&area=true&area_color=1e3a5f&hide_border=true" width="100%" alt="Contribution activity graph" />
+<!--
+  Isometric 3D contribution chart. Each block is a day, taller = more commits.
+    theme=cyan   -> cool palette (also: blue, or drop it for GitHub green)
+    chart=3dbar  -> the isometric view
+    &weeks=52    -> add this once you have a fuller year of history;
+                    right now it would render mostly empty plate
+-->
+<img src="https://ssr-contributions-svg.vercel.app/_/jahirulanik?format=svg&chart=3dbar&theme=cyan" width="62%" alt="Isometric 3D chart of my recent GitHub contributions" />
 
 </div>
 
