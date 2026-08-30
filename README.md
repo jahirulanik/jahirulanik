@@ -18,117 +18,31 @@
 
 <!-- ── STATUS BAR ─────────────────────────────────────────── -->
 <a href="https://www.jahirulanik.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=PLAYER+LOADED+%C2%B7+CLASS%3A+AI+ENGINEER+%C2%B7+STATUS%3A+BUILDING;LEVEL+UP+%C2%B7+PYTHON+%C2%B7+FASTAPI+%C2%B7+LANGGRAPH+%C2%B7+RAG;CURRENT+QUEST+%C2%B7+PRODUCTION-READY+AI+SYSTEMS" alt="PLAYER LOADED · CLASS: AI ENGINEER · STATUS: BUILDING" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3500&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=PLAYER+LOADED+%C2%B7+CLASS%3A+AI+ENGINEER+%C2%B7+STATUS%3A+BUILDING;LEVEL+UP+%C2%B7+PYTHON+%C2%B7+FASTAPI+%C2%B7+LANGGRAPH+%C2%B7+RAG;CURRENT+QUEST+%C2%B7+PRODUCTION-READY+AI+SYSTEMS" alt="PLAYER LOADED · CLASS: AI ENGINEER · STATUS: BUILDING" />
 </a>
-
-<br/>
-
-<a href="https://www.jahirulanik.com/"><img src="https://img.shields.io/badge/PORTFOLIO-jahirulanik.com-22d3ee?style=for-the-badge&labelColor=060d1a" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/md-jahirul-islam-anik"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-60a5fa?style=for-the-badge&labelColor=060d1a&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:contact.jahirulanik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND-818cf8?style=for-the-badge&labelColor=060d1a&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://komarev.com/ghpvc/?username=jahirulanik&style=for-the-badge&color=22d3ee&label=VISITORS" alt="Profile views" />
-
-</div>
-
----
-
-## `> PLAYER PROFILE`
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  NAME      :  Md Jahirul Islam Anik  ("Anik")                │
-│  CLASS     :  Backend Developer → AI Engineer                │
-│  LOCATION  :  Merseburg, Germany                             │
-│  GUILD     :  Phoveus Lab · collaborative AI lab             │
-│  TRAINING  :  B.Eng. @ Hochschule Merseburg  [IN PROGRESS]   │
-│  QUEST     :  Shipping production-ready AI systems           │
-│  SEEKING   :  Working student · internship · junior roles    │
-│              (Germany · EU · Remote)                         │
-└──────────────────────────────────────────────────────────────┘
-```
-
-- 🐍 I build backend services in **Python + FastAPI**, backed by **PostgreSQL / Supabase**.
-- 🧠 Moving deeper into AI engineering — **LangChain**, **LangGraph**, **RAG** pipelines and agents.
-- 🏗️ I care about clean architecture: controller / DTO / model / router layers, not one big `main.py`.
-- 📬 Open to working student, internship and junior **backend / AI engineering** roles.
-
----
-
-## `> ARSENAL`
-
-<table>
-<tr>
-  <td align="center"><b><code>PRIMARY</code></b><br/><sub>what I build with</sub></td>
-  <td>
-    <img src="https://img.shields.io/badge/Python-1e3a5f?style=flat-square&logo=python&logoColor=7dd3fc" alt="Python" />
-    <img src="https://img.shields.io/badge/FastAPI-0e4f52?style=flat-square&logo=fastapi&logoColor=2dd4bf" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/REST%20APIs-0e4a5c?style=flat-square&logoColor=22d3ee" alt="REST APIs" />
-  </td>
-</tr>
-<tr>
-  <td align="center"><b><code>SPELLBOOK</code></b><br/><sub>AI / LLM</sub></td>
-  <td>
-    <img src="https://img.shields.io/badge/LangChain-123b47?style=flat-square&logo=langchain&logoColor=2dd4bf" alt="LangChain" />
-    <img src="https://img.shields.io/badge/LangGraph-1c2b52?style=flat-square&logo=langgraph&logoColor=818cf8" alt="LangGraph" />
-    <img src="https://img.shields.io/badge/RAG%20%2F%20Retrieval-1c2b52?style=flat-square" alt="RAG / Retrieval" />
-    <img src="https://img.shields.io/badge/AI%20Agents-0e4a5c?style=flat-square" alt="AI Agents" />
-  </td>
-</tr>
-<tr>
-  <td align="center"><b><code>VAULT</code></b><br/><sub>where the data lives</sub></td>
-  <td>
-    <img src="https://img.shields.io/badge/PostgreSQL-16324f?style=flat-square&logo=postgresql&logoColor=60a5fa" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/Supabase-0e4f52?style=flat-square&logo=supabase&logoColor=2dd4bf" alt="Supabase" />
-    <img src="https://img.shields.io/badge/SQLAlchemy-1e3a5f?style=flat-square&logo=sqlalchemy&logoColor=93c5fd" alt="SQLAlchemy" />
-  </td>
-</tr>
-<tr>
-  <td align="center"><b><code>TOOLBELT</code></b><br/><sub>day to day</sub></td>
-  <td>
-    <img src="https://img.shields.io/badge/Git-16324f?style=flat-square&logo=git&logoColor=7dd3fc" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub-0b1220?style=flat-square&logo=github&logoColor=e2e8f0" alt="GitHub" />
-    <img src="https://img.shields.io/badge/Postman-1c2b52?style=flat-square&logo=postman&logoColor=a5b4fc" alt="Postman" />
-    <img src="https://img.shields.io/badge/Resend-0b1220?style=flat-square&logo=resend&logoColor=e2e8f0" alt="Resend" />
-  </td>
-</tr>
-<tr>
-  <td align="center"><b><code>TRAINING</code></b><br/><sub>foundations</sub></td>
-  <td>
-    <img src="https://img.shields.io/badge/C++-16324f?style=flat-square&logo=cplusplus&logoColor=60a5fa" alt="C++" />
-    <img src="https://img.shields.io/badge/C-16324f?style=flat-square&logo=c&logoColor=93c5fd" alt="C" />
-  </td>
-</tr>
-</table>
-
----
-
-## `> ACTIVITY LOG`
-
-<div align="center">
-
-<!--
-  Isometric 3D contribution chart. Each block is a day, taller = more commits.
-    theme=cyan   -> cool palette (also: blue, or drop it for GitHub green)
-    chart=3dbar  -> the isometric view
-    &weeks=52    -> add this once you have a fuller year of history;
-                    right now it would render mostly empty plate
--->
-<img src="https://ssr-contributions-svg.vercel.app/_/jahirulanik?format=svg&chart=3dbar&theme=cyan" width="62%" alt="Isometric 3D chart of my recent GitHub contributions" />
-
-</div>
-
----
-
-<div align="center">
-
-## `> INSERT COIN TO CONTINUE`
-
-**Building something with FastAPI, LangGraph or RAG?** I'd love to hear about it.
-
-<a href="mailto:contact.jahirulanik@gmail.com"><img src="https://img.shields.io/badge/contact.jahirulanik@gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=060d1a&labelColor=060d1a&color=22d3ee" alt="Email" /></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:60a5fa,100:0b1220&height=110&section=footer" width="100%" alt="" />
+<!-- ── SHORT DESCRIPTION ──────────────────────────────────── -->
+### Md Jahirul Islam Anik
+
+**Backend developer moving into AI engineering.**
+
+I build production-ready backend services with **Python** and **FastAPI**, and I'm going
+deeper into **LangChain**, **LangGraph** and **RAG** at Phoveus Lab while finishing a
+B.Eng. at Hochschule Merseburg. Based in Merseburg, Germany.
+
+*Open to working student, internship and junior backend / AI engineering roles — Germany, EU or remote.*
+
+<br/>
+
+<!-- ── CONTACT ────────────────────────────────────────────── -->
+<a href="https://www.jahirulanik.com/"><img src="https://img.shields.io/badge/PORTFOLIO-jahirulanik.com-e4e4e7?style=for-the-badge&labelColor=000000" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/md-jahirul-islam-anik"><img src="https://img.shields.io/badge/LINKEDIN-md--jahirul--islam--anik-a1a1aa?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=000000" alt="LinkedIn" /></a>
+<a href="mailto:contact.jahirulanik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-contact.jahirulanik@gmail.com-71717a?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:71717a,100:000000&height=110&section=footer" width="100%" alt="" />
 
 </div>
