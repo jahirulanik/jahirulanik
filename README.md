@@ -18,7 +18,7 @@
 
 <!-- ── STATUS BAR ─────────────────────────────────────────── -->
 <a href="https://www.jahirulanik.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3500&pause=900&color=FFFFFF&center=true&vCenter=true&width=720&lines=PLAYER+LOADED+%C2%B7+CLASS%3A+AI+ENGINEER+%C2%B7+STATUS%3A+BUILDING;LEVEL+UP+%C2%B7+PYTHON+%C2%B7+FASTAPI+%C2%B7+LANGGRAPH+%C2%B7+RAG;CURRENT+QUEST+%C2%B7+PRODUCTION-READY+AI+SYSTEMS" alt="PLAYER LOADED · CLASS: AI ENGINEER · STATUS: BUILDING" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=PLAYER+LOADED+%C2%B7+CLASS%3A+AI+ENGINEER+%C2%B7+STATUS%3A+BUILDING;LEVEL+UP+%C2%B7+PYTHON+%C2%B7+FASTAPI+%C2%B7+LANGGRAPH+%C2%B7+RAG;CURRENT+QUEST+%C2%B7+PRODUCTION-READY+AI+SYSTEMS" alt="PLAYER LOADED · CLASS: AI ENGINEER · STATUS: BUILDING" />
 </a>
 
 <br/><br/>
@@ -37,12 +37,12 @@ B.Eng. at Hochschule Merseburg. Based in Merseburg, Germany.
 <br/>
 
 <!-- ── CONTACT ────────────────────────────────────────────── -->
-<a href="https://www.jahirulanik.com/"><img src="https://img.shields.io/badge/PORTFOLIO-jahirulanik.com-e4e4e7?style=for-the-badge&labelColor=000000" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/md-jahirul-islam-anik"><img src="https://img.shields.io/badge/LINKEDIN-md--jahirul--islam--anik-a1a1aa?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=000000" alt="LinkedIn" /></a>
-<a href="mailto:contact.jahirulanik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-contact.jahirulanik@gmail.com-71717a?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=ffffff" alt="Email" /></a>
+<a href="https://www.jahirulanik.com/"><img src="https://img.shields.io/badge/PORTFOLIO-jahirulanik.com-22d3ee?style=for-the-badge&labelColor=000000" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/md-jahirul-islam-anik"><img src="https://img.shields.io/badge/LINKEDIN-md--jahirul--islam--anik-38bdf8?style=for-the-badge&labelColor=000000" alt="LinkedIn" /></a>
+<a href="mailto:contact.jahirulanik@gmail.com"><img src="https://img.shields.io/badge/EMAIL-contact.jahirulanik@gmail.com-818cf8?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=818cf8" alt="Email" /></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:71717a,100:000000&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:60a5fa,100:000000&height=110&section=footer" width="100%" alt="" />
 
 </div>
