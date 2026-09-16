@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="34" viewBox="0 0 700 34" role="img" aria-label="Python, FastAPI, LangChain, LangGraph, RAG, PostgreSQL, Supabase">
+  <title>Python · FastAPI · LangChain · LangGraph · RAG · PostgreSQL · Supabase</title>
+  <rect x="0" y="0" width="360" height="1" fill="#2dd4bf" opacity="0.28"/>
+  <text x="1" y="26"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+        font-size="15" fill="#2dd4bf">Python &#183; FastAPI &#183; LangChain &#183; LangGraph &#183; RAG &#183; PostgreSQL &#183; Supabase</text>
+</svg>
